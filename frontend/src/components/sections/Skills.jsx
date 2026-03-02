@@ -8,25 +8,25 @@ const Skills = () => {
 
   const skillLevels = {
     'System Administration': 92,
-    'Network Infrastructure': 88,
-    'IT Asset Management': 85,
-    'Server Management': 90,
-    'System Monitoring': 87,
-    'Endpoint Protection': 90,
-    'Network Security': 92,
-    'Email Security': 85,
-    'Firewall Management': 88,
-    'Vulnerability Assessment': 90,
-    'Malware Analysis': 88,
-    'Reverse Engineering': 85,
+    'Network Security': 90,
+    'IT Asset Management': 88,
+    'Malware Forensics': 87,
     'Wireshark': 90,
-    'SQL Injection Testing': 87,
-    'Security Auditing': 92,
-    'React': 85,
-    'Python': 88,
-    'FastAPI': 85,
-    'AI Integration': 82,
-    'API Development': 87
+    'Endpoint Protection': 92,
+    'Firewall Management': 88,
+    'Email Security': 87,
+    'Vulnerability Assessment': 90,
+    'EDR Technologies': 85,
+    'Problem Solving': 95,
+    'Decision Making': 90,
+    'Time Management': 92,
+    'Adaptability': 93,
+    'Customer Service': 90,
+    'Fast Learner': 95,
+    'Team Collaboration': 92,
+    'Communication': 90,
+    'Work Under Pressure': 93,
+    'Multitasking': 90
   };
 
   return (
