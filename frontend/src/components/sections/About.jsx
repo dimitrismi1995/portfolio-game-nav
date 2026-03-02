@@ -48,19 +48,19 @@ const About = () => {
             <div className="grid grid-cols-3 gap-4">
               <Card className="bg-gradient-to-br from-cyan-500/10 to-emerald-500/10 border-cyan-500/20">
                 <CardContent className="p-6 text-center">
-                  <div className="text-3xl font-bold text-cyan-400 mb-1">5+</div>
+                  <div className="text-3xl font-bold text-cyan-400 mb-1">8+</div>
                   <div className="text-sm text-gray-400">Years Exp</div>
                 </CardContent>
               </Card>
               <Card className="bg-gradient-to-br from-emerald-500/10 to-cyan-500/10 border-emerald-500/20">
                 <CardContent className="p-6 text-center">
-                  <div className="text-3xl font-bold text-emerald-400 mb-1">50+</div>
+                  <div className="text-3xl font-bold text-emerald-400 mb-1">100+</div>
                   <div className="text-sm text-gray-400">Projects</div>
                 </CardContent>
               </Card>
               <Card className="bg-gradient-to-br from-cyan-500/10 to-emerald-500/10 border-cyan-500/20">
                 <CardContent className="p-6 text-center">
-                  <div className="text-3xl font-bold text-cyan-400 mb-1">30+</div>
+                  <div className="text-3xl font-bold text-cyan-400 mb-1">50+</div>
                   <div className="text-sm text-gray-400">Clients</div>
                 </CardContent>
               </Card>

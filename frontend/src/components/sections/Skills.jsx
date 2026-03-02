@@ -7,25 +7,26 @@ const Skills = () => {
   const { skills } = portfolioData;
 
   const skillLevels = {
-    'React': 95,
-    'TypeScript': 90,
-    'Tailwind CSS': 92,
-    'Next.js': 88,
-    'Vue.js': 80,
-    'Node.js': 90,
-    'Python': 85,
-    'FastAPI': 87,
-    'PostgreSQL': 82,
+    'React': 90,
+    'TypeScript': 85,
+    'Node.js': 88,
+    'FastAPI': 90,
+    'WordPress': 95,
+    'Python': 92,
+    'TensorFlow': 80,
+    'OpenAI API': 85,
+    'LangChain': 78,
+    'AI Integration': 85,
+    'AWS': 88,
+    'Docker': 90,
+    'Kubernetes': 82,
+    'CI/CD': 87,
+    'Linux': 93,
+    'PostgreSQL': 85,
     'MongoDB': 88,
-    'Git': 93,
-    'Docker': 85,
-    'AWS': 78,
-    'Figma': 80,
-    'CI/CD': 83,
-    'UI/UX Design': 88,
-    'Responsive Design': 95,
-    'Prototyping': 82,
-    'User Research': 75
+    'Redis': 80,
+    'API Design': 90,
+    'Microservices': 85
   };
 
   return (
@@ -91,18 +92,18 @@ const Skills = () => {
               <h3 className="text-xl font-bold text-white mb-4">Core Competencies</h3>
               <div className="flex flex-wrap gap-3">
                 {[
-                  'Agile Development',
-                  'Team Leadership',
-                  'Code Review',
-                  'API Design',
-                  'Performance Optimization',
-                  'Security Best Practices',
-                  'Microservices',
-                  'Testing & QA',
-                  'Technical Documentation',
                   'Problem Solving',
-                  'Continuous Learning',
-                  'Cross-functional Collaboration'
+                  'System Architecture',
+                  'Infrastructure Management',
+                  'Digital Product Development',
+                  'AI Integration',
+                  'API Development',
+                  'Cloud Solutions',
+                  'DevOps Practices',
+                  'Database Design',
+                  'Performance Optimization',
+                  'Business Analysis',
+                  'Technical Documentation'
                 ].map((competency, index) => (
                   <span
                     key={index}

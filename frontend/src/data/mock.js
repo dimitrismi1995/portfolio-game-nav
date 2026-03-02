@@ -2,119 +2,119 @@
 
 export const portfolioData = {
   personal: {
-    name: "Alex Morgan",
-    title: "Full Stack Developer & Designer",
-    tagline: "Crafting digital experiences through code and creativity",
-    email: "alex.morgan@example.com",
-    location: "San Francisco, CA",
-    bio: "Passionate developer with 5+ years of experience building scalable web applications and intuitive user interfaces. I blend technical expertise with creative problem-solving to deliver exceptional digital solutions."
+    name: "Dimitris Michailidis",
+    title: "Technical Problem Solver",
+    tagline: "Building modern web and AI-powered solutions. I combine IT infrastructure knowledge with digital product thinking to create practical tools that solve real business problems.",
+    email: "wordpressdev225@gmail.com",
+    location: "Greece",
+    bio: "Technical problem solver specializing in modern web development and AI-powered solutions. I leverage my IT infrastructure expertise and digital product thinking to build practical tools that address real business challenges. Passionate about creating innovative solutions that bridge technology and business needs."
   },
 
   skills: [
     {
-      category: "Frontend",
-      items: ["React", "TypeScript", "Tailwind CSS", "Next.js", "Vue.js"]
+      category: "Web Development",
+      items: ["React", "TypeScript", "Node.js", "FastAPI", "WordPress"]
     },
     {
-      category: "Backend",
-      items: ["Node.js", "Python", "FastAPI", "PostgreSQL", "MongoDB"]
+      category: "AI & Machine Learning",
+      items: ["Python", "TensorFlow", "OpenAI API", "LangChain", "AI Integration"]
     },
     {
-      category: "Tools & Others",
-      items: ["Git", "Docker", "AWS", "Figma", "CI/CD"]
+      category: "Infrastructure & DevOps",
+      items: ["AWS", "Docker", "Kubernetes", "CI/CD", "Linux"]
     },
     {
-      category: "Design",
-      items: ["UI/UX Design", "Responsive Design", "Prototyping", "User Research"]
+      category: "Database & Backend",
+      items: ["PostgreSQL", "MongoDB", "Redis", "API Design", "Microservices"]
     }
   ],
 
   projects: [
     {
       id: 1,
-      title: "E-Commerce Platform",
-      description: "A full-featured online shopping platform with real-time inventory management and payment processing.",
-      technologies: ["React", "Node.js", "MongoDB", "Stripe"],
-      image: "https://images.unsplash.com/photo-1557821552-17105176677c?w=800&q=80",
+      title: "AI-Powered Analytics Platform",
+      description: "Enterprise analytics solution leveraging AI for predictive insights and automated reporting with real-time data processing.",
+      technologies: ["Python", "FastAPI", "React", "TensorFlow"],
+      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
       link: "#",
-      category: "Web Development"
+      category: "AI/ML"
     },
     {
       id: 2,
-      title: "Task Management App",
-      description: "Collaborative project management tool with real-time updates and team synchronization.",
-      technologies: ["React", "Firebase", "Tailwind CSS"],
-      image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80",
+      title: "Cloud Infrastructure Manager",
+      description: "Automated infrastructure management tool for deploying and scaling cloud resources across multiple providers.",
+      technologies: ["Python", "AWS", "Docker", "Kubernetes"],
+      image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80",
       link: "#",
-      category: "SaaS"
+      category: "Infrastructure"
     },
     {
       id: 3,
-      title: "Portfolio Builder",
-      description: "Drag-and-drop portfolio website builder with customizable templates and hosting.",
-      technologies: ["Next.js", "TypeScript", "PostgreSQL"],
-      image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=80",
+      title: "Business Process Automation",
+      description: "Workflow automation platform that streamlines business operations and integrates with existing enterprise systems.",
+      technologies: ["Node.js", "React", "PostgreSQL", "Redis"],
+      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+      link: "#",
+      category: "Automation"
+    },
+    {
+      id: 4,
+      title: "Modern Web Application",
+      description: "Scalable web platform with modern architecture, optimized performance, and seamless user experience.",
+      technologies: ["React", "TypeScript", "FastAPI", "MongoDB"],
+      image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80",
       link: "#",
       category: "Web Development"
     },
     {
-      id: 4,
-      title: "Analytics Dashboard",
-      description: "Real-time data visualization dashboard for business intelligence and insights.",
-      technologies: ["React", "D3.js", "Python", "FastAPI"],
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
-      link: "#",
-      category: "Data Visualization"
-    },
-    {
       id: 5,
-      title: "Social Media App",
-      description: "Mobile-first social platform with instant messaging and content sharing features.",
-      technologies: ["React Native", "Node.js", "Socket.io"],
-      image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&q=80",
+      title: "AI Content Management System",
+      description: "CMS enhanced with AI capabilities for content optimization, SEO recommendations, and automated workflows.",
+      technologies: ["WordPress", "Python", "OpenAI API", "MySQL"],
+      image: "https://images.unsplash.com/photo-1432888622747-4eb9a8f2c293?w=800&q=80",
       link: "#",
-      category: "Mobile App"
+      category: "AI/ML"
     },
     {
       id: 6,
-      title: "AI Content Generator",
-      description: "AI-powered tool for generating marketing copy and creative content.",
-      technologies: ["Python", "OpenAI API", "React", "FastAPI"],
-      image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+      title: "DevOps Dashboard",
+      description: "Unified monitoring and deployment dashboard for managing CI/CD pipelines and infrastructure health.",
+      technologies: ["React", "Node.js", "Docker", "Grafana"],
+      image: "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=800&q=80",
       link: "#",
-      category: "AI/ML"
+      category: "DevOps"
     }
   ],
 
   experience: [
     {
-      company: "Tech Innovators Inc.",
-      role: "Senior Full Stack Developer",
-      period: "2022 - Present",
-      description: "Leading development of scalable web applications and mentoring junior developers."
+      company: "Freelance / Independent Projects",
+      role: "Technical Problem Solver & Developer",
+      period: "2020 - Present",
+      description: "Building modern web applications and AI-powered solutions for clients. Specializing in infrastructure optimization and digital product development."
     },
     {
-      company: "Creative Digital Agency",
+      company: "IT Infrastructure & Development",
       role: "Full Stack Developer",
-      period: "2020 - 2022",
-      description: "Built custom web solutions for diverse clients across multiple industries."
+      period: "2018 - 2020",
+      description: "Developed and maintained enterprise web applications while managing IT infrastructure and deployment pipelines."
     },
     {
-      company: "StartUp Labs",
-      role: "Junior Developer",
-      period: "2019 - 2020",
-      description: "Developed features for MVP products and assisted in product launches."
+      company: "Web Development & WordPress",
+      role: "WordPress Developer",
+      period: "2016 - 2018",
+      description: "Created custom WordPress solutions, themes, and plugins for diverse business requirements."
     }
   ],
 
   contact: {
-    email: "alex.morgan@example.com",
-    phone: "+1 (555) 123-4567",
+    email: "wordpressdev225@gmail.com",
+    phone: "+30 XXX XXX XXXX",
     social: {
-      github: "https://github.com",
-      linkedin: "https://linkedin.com",
+      github: "https://github.com/dimitrismi1995",
+      linkedin: "https://www.linkedin.com/in/dimitris-michailidis-97919a134",
       twitter: "https://twitter.com",
-      portfolio: "https://example.com"
+      portfolio: "https://dimitrismichailidis.com"
     }
   },
 
