@@ -7,26 +7,26 @@ const Skills = () => {
   const { skills } = portfolioData;
 
   const skillLevels = {
+    'Digital Product Design': 88,
+    'Solution Architecture': 90,
+    'API Development': 87,
+    'Full-Stack Development': 85,
+    'System Design': 90,
     'System Administration': 92,
     'Network Security': 90,
-    'IT Asset Management': 88,
     'Malware Forensics': 87,
-    'Wireshark': 90,
     'Endpoint Protection': 92,
-    'Firewall Management': 88,
-    'Email Security': 87,
     'Vulnerability Assessment': 90,
-    'EDR Technologies': 85,
     'Problem Solving': 95,
-    'Decision Making': 90,
-    'Time Management': 92,
-    'Adaptability': 93,
-    'Customer Service': 90,
+    'Creative Thinking': 88,
+    'Product Strategy': 87,
+    'UX Mindset': 85,
+    'Innovation': 90,
     'Fast Learner': 95,
     'Team Collaboration': 92,
-    'Communication': 90,
-    'Work Under Pressure': 93,
-    'Multitasking': 90
+    'Decision Making': 90,
+    'Adaptability': 93,
+    'Communication': 90
   };
 
   return (

@@ -3,7 +3,7 @@ import { ArrowRight, Github, Linkedin, Mail } from 'lucide-react';
 import { portfolioData } from '../../data/mock';
 
 const Home = () => {
-  const { personal } = portfolioData;
+  const { personal, contact } = portfolioData;
 
   return (
     <section className="min-h-screen flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-gray-950 via-gray-900 to-black">
@@ -39,19 +39,23 @@ const Home = () => {
           {/* Social links */}
           <div className="flex items-center justify-center gap-4 mb-12 animate-fade-in-up" style={{ animationDelay: '0.3s' }}>
             <a
-              href={personal.contact?.social?.github || '#'}
+              href={contact.social.github}
+              target="_blank"
+              rel="noopener noreferrer"
               className="p-3 bg-gray-800/50 hover:bg-gray-800 border border-gray-700 hover:border-cyan-500 rounded-lg transition-all duration-300 hover:scale-110 group"
             >
               <Github size={24} className="text-gray-400 group-hover:text-cyan-400" />
             </a>
             <a
-              href={personal.contact?.social?.linkedin || '#'}
+              href={contact.social.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
               className="p-3 bg-gray-800/50 hover:bg-gray-800 border border-gray-700 hover:border-cyan-500 rounded-lg transition-all duration-300 hover:scale-110 group"
             >
               <Linkedin size={24} className="text-gray-400 group-hover:text-cyan-400" />
             </a>
             <a
-              href={`mailto:${personal.email}`}
+              href={`mailto:${contact.email}`}
               className="p-3 bg-gray-800/50 hover:bg-gray-800 border border-gray-700 hover:border-cyan-500 rounded-lg transition-all duration-300 hover:scale-110 group"
             >
               <Mail size={24} className="text-gray-400 group-hover:text-cyan-400" />

@@ -92,18 +92,24 @@ const Contact = () => {
               <div className="flex gap-4">
                 <a
                   href={contact.social?.github || '#'}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="p-4 bg-gray-800/50 hover:bg-gray-800 border border-gray-700 hover:border-cyan-500 rounded-lg transition-all duration-300 hover:scale-110 group"
                 >
                   <Github size={24} className="text-gray-400 group-hover:text-cyan-400" />
                 </a>
                 <a
                   href={contact.social?.linkedin || '#'}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="p-4 bg-gray-800/50 hover:bg-gray-800 border border-gray-700 hover:border-cyan-500 rounded-lg transition-all duration-300 hover:scale-110 group"
                 >
                   <Linkedin size={24} className="text-gray-400 group-hover:text-cyan-400" />
                 </a>
                 <a
                   href={contact.social?.twitter || '#'}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="p-4 bg-gray-800/50 hover:bg-gray-800 border border-gray-700 hover:border-cyan-500 rounded-lg transition-all duration-300 hover:scale-110 group"
                 >
                   <Twitter size={24} className="text-gray-400 group-hover:text-cyan-400" />

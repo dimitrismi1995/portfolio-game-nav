@@ -3,86 +3,77 @@
 export const portfolioData = {
   personal: {
     name: "Dimitris Michailidis",
-    title: "IT Support Executive",
-    tagline: "Experienced IT professional with a strong background in managing, maintaining, and optimizing IT infrastructure. Skilled in IT project management, technical troubleshooting, system automation, and security.",
+    title: "IT Professional & Solution Builder",
+    tagline: "Experienced IT professional with a passion for building digital products. I combine technical expertise with creative thinking to design and develop practical solutions that solve real-world problems.",
     email: "wordpressdev225@gmail.com",
     location: "Nicosia, Cyprus",
-    bio: "An experienced IT Support Executive with a strong background in managing, maintaining, and optimizing IT infrastructure to ensure seamless operations. Skilled in IT project management, technical troubleshooting, system automation, and documentation. Proven ability to enhance efficiency through workflow automation, asset management, and KPI monitoring. Adept at coordinating IT procurement, compliance, and vendor management while providing high-level technical support for enterprise systems."
+    bio: "An experienced IT professional with a builder's mindset and creative approach to digital product development. I blend deep technical knowledge in IT infrastructure and security with product thinking to create innovative solutions. Skilled in transforming complex IT challenges into elegant, user-friendly products through system automation, smart workflows, and modern development practices. Passionate about building tools that make a difference."
   },
 
   skills: [
     {
-      category: "Technical Skills",
-      items: ["System Administration", "Network Security", "IT Asset Management", "Malware Forensics", "Wireshark"]
+      category: "Product & Development",
+      items: ["Digital Product Design", "Solution Architecture", "API Development", "Full-Stack Development", "System Design"]
     },
     {
-      category: "IT Security",
-      items: ["Endpoint Protection", "Firewall Management", "Email Security", "Vulnerability Assessment", "EDR Technologies"]
+      category: "IT & Security Expertise",
+      items: ["System Administration", "Network Security", "Malware Forensics", "Endpoint Protection", "Vulnerability Assessment"]
+    },
+    {
+      category: "Creative & Innovation",
+      items: ["Problem Solving", "Creative Thinking", "Product Strategy", "UX Mindset", "Innovation"]
     },
     {
       category: "Professional Skills",
-      items: ["Problem Solving", "Decision Making", "Time Management", "Adaptability", "Customer Service"]
-    },
-    {
-      category: "Soft Skills",
-      items: ["Fast Learner", "Team Collaboration", "Communication", "Work Under Pressure", "Multitasking"]
+      items: ["Fast Learner", "Team Collaboration", "Decision Making", "Adaptability", "Communication"]
     }
   ],
 
   projects: [
     {
       id: 1,
-      title: "Email Phishing Research Project",
-      description: "Final year university project analyzing phishing attacks, their societal impact, and prevention strategies. Utilized data sets to analyze patterns and features related to phishing attacks.",
-      technologies: ["Security Research", "Data Analysis", "Phishing Prevention"],
-      image: "https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?w=800&q=80",
+      title: "IT Asset Management SaaS Platform",
+      description: "Cloud-based SaaS solution for managing IT assets, tracking equipment lifecycle, and automating procurement workflows. Features real-time monitoring, KPI dashboards, and automated compliance reporting.",
+      technologies: ["React", "Python", "FastAPI", "MongoDB", "Cloud"],
+      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
       link: "#",
-      category: "Research"
+      category: "SaaS"
     },
     {
       id: 2,
-      title: "IT Ticketing System & Automation",
-      description: "Developed automated workflows for IT asset management, implemented KPIs and SLAs monitoring to optimize IT service delivery and efficiency at Cyprus Public Transport.",
-      technologies: ["Process Automation", "Asset Management", "KPI Monitoring"],
-      image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80",
+      title: "Mobile Security Companion App",
+      description: "Mobile application for monitoring network security status, receiving real-time threat alerts, and managing endpoint protection across devices. Built for IT administrators on-the-go.",
+      technologies: ["React Native", "Node.js", "Real-time Sync"],
+      image: "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&q=80",
       link: "#",
-      category: "IT Management"
+      category: "Mobile App"
     },
     {
       id: 3,
-      title: "Network Infrastructure Design",
-      description: "Led team project to design comprehensive network infrastructure for building deployment. Demonstrated leadership through task delegation and technical planning.",
-      technologies: ["Network Design", "Team Leadership", "Infrastructure"],
-      image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80",
+      title: "Corporate IT Services Website",
+      description: "Modern, responsive website for IT consulting services featuring service catalog, automated quote system, client portal, and integrated ticketing system with seamless user experience.",
+      technologies: ["React", "Tailwind CSS", "FastAPI", "CMS"],
+      image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=80",
       link: "#",
-      category: "Infrastructure"
+      category: "Website"
     },
     {
       id: 4,
-      title: "Security Vulnerability Assessment",
-      description: "Conducted comprehensive security analysis of supermarket information system. Identified vulnerabilities, designed SQL injection for research, and recommended preventive measures.",
-      technologies: ["Security Auditing", "SQL Injection", "Vulnerability Testing"],
-      image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
+      title: "Network Monitoring & Analytics SaaS",
+      description: "Real-time network monitoring SaaS with AI-powered anomaly detection, automated threat response, and comprehensive analytics dashboards for proactive IT infrastructure management.",
+      technologies: ["Python", "AI/ML", "WebSockets", "PostgreSQL"],
+      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
       link: "#",
-      category: "Security"
+      category: "SaaS"
     },
     {
       id: 5,
-      title: "Malware Forensics Investigation",
-      description: "Analyzed network intrusion using advanced forensic techniques, reverse engineering, and network monitoring tools like Wireshark during university coursework.",
-      technologies: ["Malware Analysis", "Wireshark", "Reverse Engineering"],
-      image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80",
+      title: "Automated IT Documentation SaaS",
+      description: "Smart documentation platform that automatically generates and maintains IT system documentation, technical manuals, and compliance reports using AI-assisted workflows and version control.",
+      technologies: ["React", "FastAPI", "AI APIs", "Cloud Storage"],
+      image: "https://images.unsplash.com/photo-1432888622747-4eb9a8f2c293?w=800&q=80",
       link: "#",
-      category: "Security"
-    },
-    {
-      id: 6,
-      title: "WiFi On Bus Platform Support",
-      description: "Coordinated service integration into hosting environment, managed system developments, and provided technical support for Wi-Fi connectivity on buses.",
-      technologies: ["System Integration", "Wi-Fi", "Technical Support"],
-      image: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=800&q=80",
-      link: "#",
-      category: "Infrastructure"
+      category: "SaaS"
     }
   ],
 
@@ -129,7 +120,7 @@ export const portfolioData = {
 
   contact: {
     email: "wordpressdev225@gmail.com",
-    phone: "+30 XXX XXX XXXX",
+    phone: "+357 XXX XXX XXXX",
     social: {
       github: "https://github.com/dimitrismi1995",
       linkedin: "https://www.linkedin.com/in/dimitris-michailidis-97919a134",
