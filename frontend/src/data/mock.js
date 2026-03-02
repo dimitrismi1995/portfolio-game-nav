@@ -7,103 +7,103 @@ export const portfolioData = {
     tagline: "Building modern web and AI-powered solutions. I combine IT infrastructure knowledge with digital product thinking to create practical tools that solve real business problems.",
     email: "wordpressdev225@gmail.com",
     location: "Greece",
-    bio: "Technical problem solver specializing in modern web development and AI-powered solutions. I leverage my IT infrastructure expertise and digital product thinking to build practical tools that address real business challenges. Passionate about creating innovative solutions that bridge technology and business needs."
+    bio: "IT infrastructure specialist and technical problem solver with expertise in network security, system administration, and malware forensics. I leverage modern web development skills alongside deep IT security knowledge to build practical solutions. Experienced in vulnerability assessment, endpoint protection, process automation, and network infrastructure design."
   },
 
   skills: [
     {
-      category: "Modern Web Development",
-      items: ["React", "Node.js", "Python", "FastAPI", "JavaScript"]
+      category: "IT Infrastructure & Systems",
+      items: ["System Administration", "Network Infrastructure", "IT Asset Management", "Server Management", "System Monitoring"]
     },
     {
-      category: "AI-Powered Solutions",
-      items: ["OpenAI Integration", "AI APIs", "Machine Learning", "Prompt Engineering"]
+      category: "IT Security",
+      items: ["Endpoint Protection", "Network Security", "Email Security", "Firewall Management", "Vulnerability Assessment"]
     },
     {
-      category: "IT Infrastructure",
-      items: ["Cloud Services", "Docker", "Server Management", "Deployment", "Monitoring"]
+      category: "Security Analysis & Forensics",
+      items: ["Malware Analysis", "Reverse Engineering", "Wireshark", "SQL Injection Testing", "Security Auditing"]
     },
     {
-      category: "Digital Product Thinking",
-      items: ["Problem Analysis", "Solution Design", "Product Strategy", "Business Logic"]
+      category: "Modern Web & AI Development",
+      items: ["React", "Python", "FastAPI", "AI Integration", "API Development"]
     }
   ],
 
   projects: [
     {
       id: 1,
-      title: "AI-Powered Analytics Platform",
-      description: "Enterprise analytics solution leveraging AI for predictive insights and automated reporting with real-time data processing.",
-      technologies: ["Python", "FastAPI", "React", "TensorFlow"],
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+      title: "IT Ticketing System & Automation",
+      description: "Developed automated workflows for IT asset management, implemented KPIs and SLAs monitoring to optimize IT service delivery and efficiency.",
+      technologies: ["Process Automation", "Asset Management", "KPI Monitoring"],
+      image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80",
       link: "#",
-      category: "AI/ML"
+      category: "IT Management"
     },
     {
       id: 2,
-      title: "Cloud Infrastructure Manager",
-      description: "Automated infrastructure management tool for deploying and scaling cloud resources across multiple providers.",
-      technologies: ["Python", "AWS", "Docker", "Kubernetes"],
-      image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80",
+      title: "Network Infrastructure Design",
+      description: "Led team project to design comprehensive network infrastructure for building deployment. Demonstrated leadership through task delegation and technical planning.",
+      technologies: ["Network Design", "Team Leadership", "Infrastructure"],
+      image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80",
       link: "#",
       category: "Infrastructure"
     },
     {
       id: 3,
-      title: "Business Process Automation",
-      description: "Workflow automation platform that streamlines business operations and integrates with existing enterprise systems.",
-      technologies: ["Node.js", "React", "PostgreSQL", "Redis"],
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+      title: "Security Vulnerability Assessment",
+      description: "Conducted comprehensive security analysis of supermarket information system. Identified vulnerabilities and recommended preventive measures.",
+      technologies: ["Security Auditing", "SQL Injection", "Vulnerability Testing"],
+      image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80",
       link: "#",
-      category: "Automation"
+      category: "Security"
     },
     {
       id: 4,
-      title: "Modern Web Application",
-      description: "Scalable web platform with modern architecture, optimized performance, and seamless user experience.",
-      technologies: ["React", "TypeScript", "FastAPI", "MongoDB"],
-      image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80",
+      title: "Malware Forensics Investigation",
+      description: "Analyzed network intrusion using advanced forensic techniques, reverse engineering, and network monitoring tools like Wireshark.",
+      technologies: ["Malware Analysis", "Wireshark", "Reverse Engineering"],
+      image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80",
       link: "#",
-      category: "Web Development"
+      category: "Security"
     },
     {
       id: 5,
-      title: "AI Content Management System",
-      description: "CMS enhanced with AI capabilities for content optimization, SEO recommendations, and automated workflows.",
-      technologies: ["WordPress", "Python", "OpenAI API", "MySQL"],
-      image: "https://images.unsplash.com/photo-1432888622747-4eb9a8f2c293?w=800&q=80",
+      title: "Corporate Network Security",
+      description: "Implemented endpoint protection, email security, and firewall solutions. Managed threats on Microsoft Exchange Servers and EDR technologies.",
+      technologies: ["Endpoint Protection", "Firewall", "Email Security"],
+      image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=80",
       link: "#",
-      category: "AI/ML"
+      category: "Security"
     },
     {
       id: 6,
-      title: "DevOps Dashboard",
-      description: "Unified monitoring and deployment dashboard for managing CI/CD pipelines and infrastructure health.",
-      technologies: ["React", "Node.js", "Docker", "Grafana"],
-      image: "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=800&q=80",
+      title: "WiFi On Bus Platform",
+      description: "Coordinated service integration into hosting environment, managed system developments, and provided technical support for Wi-Fi connectivity.",
+      technologies: ["System Integration", "Wi-Fi", "Technical Support"],
+      image: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=800&q=80",
       link: "#",
-      category: "DevOps"
+      category: "Infrastructure"
     }
   ],
 
   experience: [
     {
-      company: "Freelance / Independent Projects",
-      role: "Technical Problem Solver & Developer",
+      company: "IT Infrastructure & Security Projects",
+      role: "IT Systems Administrator & Security Specialist",
       period: "2020 - Present",
-      description: "Building modern web applications and AI-powered solutions for clients. Specializing in infrastructure optimization and digital product development."
+      description: "Managing IT infrastructure, security systems, and process automation. Expertise in endpoint protection, network security, malware forensics, and vulnerability assessment using advanced tools and methodologies."
     },
     {
-      company: "IT Infrastructure & Development",
-      role: "Full Stack Developer",
-      period: "2018 - 2020",
-      description: "Developed and maintained enterprise web applications while managing IT infrastructure and deployment pipelines."
+      company: "WiFi_On_Bus & Peplink Support",
+      role: "Technical Support & System Integration",
+      period: "2019 - 2020",
+      description: "Coordinated service integration into hosting environments, managed system developments, and provided technical support for Wi-Fi connectivity on buses and platform systems."
     },
     {
-      company: "Web Development & WordPress",
-      role: "WordPress Developer",
-      period: "2016 - 2018",
-      description: "Created custom WordPress solutions, themes, and plugins for diverse business requirements."
+      company: "School Project IT Management",
+      role: "IT Support & Equipment Management",
+      period: "2018 - 2019",
+      description: "Prepared, installed, and maintained IT equipment for school projects. Acted as liaison for troubleshooting technical issues, ensuring seamless system functionality."
     }
   ],
 

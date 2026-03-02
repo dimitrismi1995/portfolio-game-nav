@@ -7,24 +7,26 @@ const Skills = () => {
   const { skills } = portfolioData;
 
   const skillLevels = {
-    'React': 90,
-    'Node.js': 88,
-    'Python': 90,
-    'FastAPI': 85,
-    'JavaScript': 92,
-    'OpenAI Integration': 85,
-    'AI APIs': 87,
-    'Machine Learning': 80,
-    'Prompt Engineering': 82,
-    'Cloud Services': 85,
-    'Docker': 88,
+    'System Administration': 92,
+    'Network Infrastructure': 88,
+    'IT Asset Management': 85,
     'Server Management': 90,
-    'Deployment': 87,
-    'Monitoring': 83,
-    'Problem Analysis': 95,
-    'Solution Design': 92,
-    'Product Strategy': 88,
-    'Business Logic': 90
+    'System Monitoring': 87,
+    'Endpoint Protection': 90,
+    'Network Security': 92,
+    'Email Security': 85,
+    'Firewall Management': 88,
+    'Vulnerability Assessment': 90,
+    'Malware Analysis': 88,
+    'Reverse Engineering': 85,
+    'Wireshark': 90,
+    'SQL Injection Testing': 87,
+    'Security Auditing': 92,
+    'React': 85,
+    'Python': 88,
+    'FastAPI': 85,
+    'AI Integration': 82,
+    'API Development': 87
   };
 
   return (
@@ -90,18 +92,18 @@ const Skills = () => {
               <h3 className="text-xl font-bold text-white mb-4">Core Competencies</h3>
               <div className="flex flex-wrap gap-3">
                 {[
-                  'Technical Problem Solving',
-                  'IT Infrastructure',
-                  'Digital Product Development',
-                  'AI Integration',
-                  'Web Architecture',
-                  'Business Solutions',
-                  'System Design',
-                  'API Development',
-                  'Cloud Deployment',
-                  'Performance Optimization',
-                  'Practical Tool Building',
-                  'Modern Web Stack'
+                  'IT Infrastructure Management',
+                  'Network Security',
+                  'System Administration',
+                  'Security Auditing',
+                  'Malware Forensics',
+                  'Process Automation',
+                  'Vulnerability Assessment',
+                  'Technical Troubleshooting',
+                  'IT Documentation',
+                  'Team Leadership',
+                  'KPI & SLA Monitoring',
+                  'Compliance Management'
                 ].map((competency, index) => (
                   <span
                     key={index}
