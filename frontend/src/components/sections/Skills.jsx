@@ -8,25 +8,23 @@ const Skills = () => {
 
   const skillLevels = {
     'React': 90,
-    'TypeScript': 85,
     'Node.js': 88,
-    'FastAPI': 90,
-    'WordPress': 95,
-    'Python': 92,
-    'TensorFlow': 80,
-    'OpenAI API': 85,
-    'LangChain': 78,
-    'AI Integration': 85,
-    'AWS': 88,
-    'Docker': 90,
-    'Kubernetes': 82,
-    'CI/CD': 87,
-    'Linux': 93,
-    'PostgreSQL': 85,
-    'MongoDB': 88,
-    'Redis': 80,
-    'API Design': 90,
-    'Microservices': 85
+    'Python': 90,
+    'FastAPI': 85,
+    'JavaScript': 92,
+    'OpenAI Integration': 85,
+    'AI APIs': 87,
+    'Machine Learning': 80,
+    'Prompt Engineering': 82,
+    'Cloud Services': 85,
+    'Docker': 88,
+    'Server Management': 90,
+    'Deployment': 87,
+    'Monitoring': 83,
+    'Problem Analysis': 95,
+    'Solution Design': 92,
+    'Product Strategy': 88,
+    'Business Logic': 90
   };
 
   return (
@@ -92,18 +90,18 @@ const Skills = () => {
               <h3 className="text-xl font-bold text-white mb-4">Core Competencies</h3>
               <div className="flex flex-wrap gap-3">
                 {[
-                  'Problem Solving',
-                  'System Architecture',
-                  'Infrastructure Management',
+                  'Technical Problem Solving',
+                  'IT Infrastructure',
                   'Digital Product Development',
                   'AI Integration',
+                  'Web Architecture',
+                  'Business Solutions',
+                  'System Design',
                   'API Development',
-                  'Cloud Solutions',
-                  'DevOps Practices',
-                  'Database Design',
+                  'Cloud Deployment',
                   'Performance Optimization',
-                  'Business Analysis',
-                  'Technical Documentation'
+                  'Practical Tool Building',
+                  'Modern Web Stack'
                 ].map((competency, index) => (
                   <span
                     key={index}

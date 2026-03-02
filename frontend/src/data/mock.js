@@ -12,20 +12,20 @@ export const portfolioData = {
 
   skills: [
     {
-      category: "Web Development",
-      items: ["React", "TypeScript", "Node.js", "FastAPI", "WordPress"]
+      category: "Modern Web Development",
+      items: ["React", "Node.js", "Python", "FastAPI", "JavaScript"]
     },
     {
-      category: "AI & Machine Learning",
-      items: ["Python", "TensorFlow", "OpenAI API", "LangChain", "AI Integration"]
+      category: "AI-Powered Solutions",
+      items: ["OpenAI Integration", "AI APIs", "Machine Learning", "Prompt Engineering"]
     },
     {
-      category: "Infrastructure & DevOps",
-      items: ["AWS", "Docker", "Kubernetes", "CI/CD", "Linux"]
+      category: "IT Infrastructure",
+      items: ["Cloud Services", "Docker", "Server Management", "Deployment", "Monitoring"]
     },
     {
-      category: "Database & Backend",
-      items: ["PostgreSQL", "MongoDB", "Redis", "API Design", "Microservices"]
+      category: "Digital Product Thinking",
+      items: ["Problem Analysis", "Solution Design", "Product Strategy", "Business Logic"]
     }
   ],
 
